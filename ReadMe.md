@@ -8,4 +8,4 @@
 **Frontend** · TypeScript, React, Next.js, Tailwind CSS  
 **Backend** · NestJS, Prisma, PostgreSQL
 
-[LinkedIn](https://linkedin.com/in/carlo-allan-laynes-71b500248)
+[LinkedIn](https://linkedin.com/in/carlo-allan-laynes)
