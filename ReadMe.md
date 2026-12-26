@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/greeting.svg">
-  <img src="./assets/signature.webp" width="100%" alt="Carlo Allan Laynes. Quality first. Simplicity second. Complexity only when justified.">
+  <img src="./assets/atelier.webp" width="100%" alt="Carlo Allan Laynes. Quality first. Simplicity second. Complexity only when justified.">
 </picture>
 
 ### Much to learn, much to figure out.
