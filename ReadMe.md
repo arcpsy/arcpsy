@@ -1,9 +1,7 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/mobile.png?v=2">
-  <img src="./assets/signature.png?v=2" width="100%" alt="Carlo Allan Laynes — Quality first. Simplicity second. Complexity only when justified. Illustrated with a copper and ivory paper flying fish.">
+  <source media="(max-width: 600px)" srcset="./assets/greeting.svg">
+  <img src="./assets/signature.webp" width="100%" alt="Carlo Allan Laynes. Quality first. Simplicity second. Complexity only when justified.">
 </picture>
-
-<br>
 
 ### Much to learn, much to figure out.
 
